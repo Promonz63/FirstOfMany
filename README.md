@@ -21,3 +21,5 @@ https://promonz63.github.io/firstofmany/
 The site will be live in about one minute.
 
 More episodes and images can be added at any time. All free .
+
+<!-- Redeploy Pages: publish Nana Cindy on episodes and stories -->
