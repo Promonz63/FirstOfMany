@@ -1,6 +1,6 @@
 # firstofmany
 
-Free children's Bible story website featuring Peppi, Xmann, Shann, Nanna and Koro.
+Free children's Bible story website featuring Peppi, Xmann, Shanni, Nanna and Koro.
 
 - Accurate to the firstborn teaching with full Bible verses
 - Engaging for 8-10 year olds
@@ -9,7 +9,7 @@ Free children's Bible story website featuring Peppi, Xmann, Shann, Nanna and Kor
 
 ## Live Site
 Once GitHub Pages is enabled, visit:
-https://promonz63.github.io/FirstOfMany/
+https://promonz63.github.io/firstofmany/
 
 ## Enable Free Hosting (30 seconds)
 1. Go to the repository Settings
