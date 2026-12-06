@@ -1,6 +1,6 @@
 # firstofmany
 
-Free children's Bible story website featuring Peppi, Xman, Shanni, Nanna and Koro.
+Free children's Bible story website featuring Peppi, Xmann, Shann, Nanna and Koro.
 
 - Accurate to the firstborn teaching with full Bible verses
 - Engaging for 8-10 year olds
