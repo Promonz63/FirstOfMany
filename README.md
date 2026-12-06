@@ -20,4 +20,4 @@ https://promonz63.github.io/FistOfMany/
 
 The site will be live in about one minute.
 
-More episodes and images can be added at any time. All free.
+More episodes and images can be added at any time. All free .
